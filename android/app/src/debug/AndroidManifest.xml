@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application xmlns:tools="http://schemas.android.com/tools">
+        <activity android:name=".MainActivity" android:exported="true" tools:replace="android:exported" />
+        <activity android:name="com.joongwon.strum.debug.InputProbeActivity" android:exported="false" android:label="STRUM input probe" />
+        <activity android:name="com.joongwon.strum.debug.GuidedCheckActivity" android:exported="false" android:label="STRUM guided check" />
+        <activity android:name="com.joongwon.strum.debug.SpeakerCheckActivity" android:exported="false" android:label="STRUM speaker check" />
+    </application>
+    <instrumentation android:name="com.joongwon.strum.debug.InputProbeInstrumentation"
+        android:targetPackage="com.joongwon.strum" android:label="STRUM input route probe" />
+    <instrumentation android:name="com.joongwon.strum.debug.CnnBenchmarkInstrumentation"
+        android:targetPackage="com.joongwon.strum" android:label="STRUM CNN benchmark" />
+</manifest>

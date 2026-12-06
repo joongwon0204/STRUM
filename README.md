@@ -16,13 +16,8 @@ STRUM proposes a virtual guitar interface that uses a single smartphone: one han
 
 ## Project status
 
-The current repository contains the **project proposal and design assets**. Android prototyping, dataset collection, and model training are planned work.
+The Android app uses LLAP-style single-axis sensing on a Galaxy S24+. The user holds the phone in the left hand and makes a diagonal downstroke with the right hand. The app displays stroke detections and provides a guided protocol to collect positives and everyday non-strum motions. Labelled data can be used to fit and import a model for the same setup.
 
-## Proposed pipeline
+## Android app
 
-1. Transmit multi-frequency acoustic signals through the phone's speaker and record hand reflections with its microphones.
-2. Apply LLAP-based signal processing to estimate 2D hand trajectories.
-3. Recognize strums and estimate direction and relative intensity from sliding-window trajectories.
-4. Combine the recognized gestures with touchscreen chord selection to play guitar sounds.
-
-The target device is a **Galaxy S24+ (Android)**. The proposal also covers device-motion compensation, multipath mitigation, and model optimization for on-device inference.
+Open [android/](android/) in Android Studio. See the [Android setup, collection and training instructions](android/README.md), [signal processing references](android/docs/LLAP.md), and [device validation history](android/docs/VALIDATION.md).

@@ -1,0 +1,47 @@
+{
+  "device_model": "SM-S926N",
+  "measured_on": "2026-11-10",
+  "measurement_source": "user ruler measurement; user confirmed centimetres",
+  "reported_cm": {
+    "A": 4.9,
+    "B": 3.1,
+    "C": 5.4,
+    "D": 15.8
+  },
+  "measurements_mm": {
+    "A": 49,
+    "B": 31,
+    "C": 54,
+    "D": 158
+  },
+  "coordinate_convention": {
+    "origin": "lower speaker aperture centre",
+    "positive_x": "screen right",
+    "positive_y": "towards top of handset"
+  },
+  "candidate_microphones_mm": {
+    "channel_0": [
+      -5,
+      158
+    ],
+    "channel_1": [
+      -23,
+      0
+    ]
+  },
+  "speaker_to_mic_distance_mm": [
+    158.07909412695912,
+    23
+  ],
+  "assumptions": [
+    "upper microphone is channel 0; lower microphone is channel 1",
+    "right logical output is lower speaker",
+    "lower microphone and lower speaker share projected y=0"
+  ],
+  "microphone_mapping_verified": false,
+  "single_speaker_output_verified": false,
+  "internal_acoustic_centres_measured": false,
+  "tracking_accuracy_validated": false,
+  "device_preferences_geometry_saved": true,
+  "current_experimental_tones": 16
+}
